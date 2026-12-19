@@ -2,11 +2,12 @@ name: Daily Update
 
 on:
   schedule:
-    - cron: '0 22 * * *'
+    - cron: "0 22 * * *"
   workflow_dispatch:
-    branches:
-      - main
 
+permissions:
+  contents: write
+  
 jobs:
   run_script:
     runs-on: ubuntu-latest
