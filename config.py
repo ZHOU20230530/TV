@@ -5,11 +5,11 @@
 
 # ── IP 优先级 ───────────────────────────────────────────────────────
 # "ipv6" = IPv6 地址优先排在前面；"ipv4" = IPv4 优先
-ip_version_priority = "ipv6"
+ip_version_priority = "ipv4"
 
 # ── 源优先级 ────────────────────────────────────────────────────────
 # "hotel" = 酒店源优先排在前面；"subscription" = 订阅源优先
-source_priority = "hotel"
+source_priority = "subscription"
 
 # 每频道最大线路数，0 = 不限制
 max_lines_per_channel = 8
@@ -31,7 +31,7 @@ source_urls = [
 #                      "Alibaba Cloud", "Tencent" 等
 hotel_config = {
     "hotel_api": "",
-    "enabled": True,
+    "enabled":False,
     "allowed_orgs": ["China Mobile","Alibaba Cloud"],
 }
 
